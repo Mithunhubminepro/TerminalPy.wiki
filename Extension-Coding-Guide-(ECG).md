@@ -1,0 +1,1 @@
+Hello! **Welcome to ECG (Extension Coding Guide!)**
